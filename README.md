@@ -1,50 +1,10 @@
-<h1 align="center">Hi, I'm Mohit 👋</h1>
-
 <p align="center">
-  Forensic Science student at NFSU Agartala, interested in digital forensics, OSINT, and binary exploitation.<br>
-  I spend my free time on CTFs, ricing my Linux setup, and building small AI-powered tools.<br>
-  Co-running a small web design & cybersecurity consultancy on the side.
+<img src="./assets/header.svg" width="100%" align="top" alt="Mohit Yadav — forensic science student into cybersecurity, web design, Python and Linux. CTF, OSINT and digital forensics.">
+<img src="./assets/links.svg" width="100%" align="top" alt="Links">
+<a href="https://github.com/Mohh12glitch"><img src="./assets/links/github.svg" width="33.333%" align="top" alt="GitHub"></a><a href="https://www.linkedin.com/in/mohit-yadav-9a90253bb"><img src="./assets/links/linkedin.svg" width="33.333%" align="top" alt="LinkedIn"></a><a href="https://www.instagram.com/beyond_mohit"><img src="./assets/links/instagram.svg" width="33.333%" align="top" alt="Instagram"></a>
+<img src="./assets/stats.svg" width="100%" align="top" alt="Stats: 0 total stars; 651 contributions in 2026, 651 all time; 0 pull requests (0 merged); current streak 0 days, longest 0 days; 0 followers; 0 forks; member since January 2023. Top languages: Python, Shell, HTML.">
+<img src="./assets/contribution-city.svg" width="100%" align="top" alt="Contribution city: an isometric night skyline with one building per day of the last year. 651 contributions, busiest day December 16 with 8.">
+<img src="./assets/stack.svg" width="100%" align="top" alt="Tech stack. Languages: Python, Shell. Frameworks: FastAPI. Systems: Linux, Arch, Hyprland, NixOS. Security: CTF, OSINT, Forensics, Stego, Pwn.">
+<img src="./assets/footer.svg" width="100%" align="top" alt="Connection closed.">
 </p>
-
-<p align="center">
-  <a href="https://github.com/Mohh12glitch/AI-pipeline">AI-pipeline</a> ·
-  <a href="https://github.com/Mohh12glitch/ai-flow-pipeline">ai-flow-pipeline</a> ·
-  <a href="#">Blog</a> ·
-  <a href="#">Consultancy</a>
-</p>
-
----
-
-### Currently
-
-- Building out **AI-pipeline** — a multi-agent Python/FastAPI app
-- Playing CTFs on **KaalCTF** and **picoCTF** — mostly forensics, steganography, and binary exploitation
-- Running **Omarchy** (Hyprland) as my daily driver, previously Arch and CachyOS
-
-### Tech stack
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Arch](https://img.shields.io/badge/-Arch%20Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white)
-![Hyprland](https://img.shields.io/badge/-Hyprland-00B4D8?style=flat-square)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-### CTF strengths
-
-`digital forensics` · `steganography` · `OSINT` · `binary exploitation` · `format string vulns` · `PIE/ASLR bypasses`
-
-### GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mohh12glitch&show_icons=true&theme=default&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohh12glitch&layout=compact&hide_border=true" />
-</p>
-
----
-
-<p align="center">
-  <a href="#">X</a> ·
-  <a href="#">LinkedIn</a> ·
-  <a href="mailto:you@example.com">Email</a>
-</p>
+<!-- Based on https://github.com/georgekobaidze/georgekobaidze (MIT licence, see LICENSE). Recoloured and customised. -->
